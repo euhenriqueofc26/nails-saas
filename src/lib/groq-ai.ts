@@ -5,7 +5,7 @@ import { normalizeContactKey, getOrCreateConversation, AI_CONTEXT_MESSAGES } fro
 const GROQ_API_KEY = process.env.GROQ_API_KEY
 const GROQ_API_URL = 'https://api.groq.com/openai/v1/chat/completions'
 
-const AI_MODEL = 'qwen/qwen3.6-27b'
+const AI_MODEL = 'llama-3.3-70b-versatile'
 
 const AI_CONFIG = {
   'qwen/qwen3.6-27b': { reasoning_effort: 'none' },
